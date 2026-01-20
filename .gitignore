@@ -1,0 +1,26 @@
+# ===== Build output =====
+target/
+*.log
+
+# ===== Maven =====
+.mvn/timing.properties
+
+# ===== IDEs =====
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# ===== OS =====
+.DS_Store
+
+# ===== Environment / Secrets =====
+.env
+.env.*
+application-local.yaml
+application-local.properties
+
+# ===== MongoDB local data =====
+data/

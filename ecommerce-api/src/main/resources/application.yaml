@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ecommerce-api
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce
+
+# Mock Payment Service URL
+payment:
+  service:
+    url: http://localhost:8081
+  webhook:
+    url: http://localhost:8080/api/webhooks/payment
